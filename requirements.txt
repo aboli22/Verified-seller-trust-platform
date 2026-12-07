@@ -1,0 +1,11 @@
+# هسته
+Django>=5.2,<5.3          # 5.2 LTS (پشتیبانی تا آوریل 2028)
+djangorestframework>=3.16,<3.17
+psycopg[binary]>=3.2,<4
+argon2-cffi>=23.1
+PyJWT>=2.8,<3
+redis>=5.0                # کلاینت کش (سازگار با Valkey)
+gunicorn>=23
+cryptography>=43
+dnspython>=2.6
+segno>=1.6

@@ -1,0 +1,42 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+*.sqlite3
+media/
+staticfiles/
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!.env.prod.example
+
+# Django
+*.sqlite3
+media/
+staticfiles/
+
+# Node.js
+node_modules/
+.next/
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+
+# Local backups
+ui_backup_*/
+_stale_backup/
+
+# Temporary diagnostic files
+bundle*.txt
+check_report.txt
+structure.txt

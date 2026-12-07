@@ -1,0 +1,3 @@
+# اگر دسترسی مستقیم به رجیستری npm محدود است، آینه داخلی (Verdaccio/Nexus) را اینجا بگذارید:
+# registry=https://npm-mirror.internal.example/
+# پس از اولین npm install فایل package-lock.json را commit کنید و بعداً از `npm ci` استفاده کنید.

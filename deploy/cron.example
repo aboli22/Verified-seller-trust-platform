@@ -1,0 +1,6 @@
+# crontab سرور (کاربر عادی با دسترسی docker). مسیر پروژه را اصلاح کنید.
+MAILTO=ops@example.ir
+15 2 * * *  cd /opt/dcitp && C="docker compose -f deploy/docker-compose.prod.yml --env-file .env.prod" && $C exec -T app python manage.py expire_accounts && $C exec -T app python manage.py expire_activity_ids && $C exec -T app python manage.py close_decided_complaints
+30 2 * * * cd /opt/dcitp && docker compose -f deploy/docker-compose.prod.yml --env-file .env.prod exec -T app python manage.py purge_documents
+0 3 * * *   cd /opt/dcitp && BACKUP_DIR=/srv/backups BACKUP_PASSPHRASE_FILE=/root/.dcitp-backup-pass ./deploy/backup.sh
+0 4 * * 0   cd /opt/dcitp && docker compose -f deploy/docker-compose.prod.yml --env-file .env.prod exec -T app python manage.py audit_verify
